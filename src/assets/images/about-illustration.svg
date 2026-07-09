@@ -1,0 +1,82 @@
+<svg width="640" height="480" viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg" font-family="'IBM Plex Sans', Arial, sans-serif">
+  <defs>
+    <radialGradient id="bgGlow2" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FFE9DB"/>
+      <stop offset="100%" stop-color="#FFF8F3"/>
+    </radialGradient>
+  </defs>
+
+  <circle cx="330" cy="240" r="235" fill="url(#bgGlow2)"/>
+
+  <!-- Device housing -->
+  <rect x="55" y="45" width="530" height="390" rx="26" fill="#0F1E2E"/>
+  <rect x="55" y="45" width="530" height="10" rx="5" fill="#22364A"/>
+
+  <!-- Small robot-arm glyph, top right of housing -->
+  <g transform="translate(526,78)">
+    <circle cx="0" cy="26" r="6.5" fill="#4A5D70"/>
+    <path d="M0 26 L9 12" stroke="#4A5D70" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="10" cy="10" r="5.5" fill="#4A5D70"/>
+  </g>
+
+  <!-- Screen -->
+  <rect x="86" y="80" width="360" height="320" rx="16" fill="#16283A"/>
+
+  <!-- Header -->
+  <circle cx="112" cy="106" r="5" fill="#FF6A1A"/>
+  <text x="126" y="111" fill="#FFFFFF" font-size="17" font-weight="600" letter-spacing="0.5">CELL 04 &#183; ROBOT STATUS</text>
+  <rect x="366" y="94" width="60" height="24" rx="12" fill="#0F7A3D"/>
+  <text x="396" y="110" fill="#FFFFFF" font-size="12" font-weight="600" text-anchor="middle">RUNNING</text>
+
+  <line x1="112" y1="130" x2="426" y2="130" stroke="#28405A" stroke-width="1.5"/>
+
+  <!-- Axis bars J1-J6 -->
+  <g>
+    <rect x="112" y="210" width="26" height="80" rx="6" fill="#FF6A1A"/>
+    <rect x="156" y="180" width="26" height="110" rx="6" fill="#FF6A1A"/>
+    <rect x="200" y="225" width="26" height="65" rx="6" fill="#FF8D4D"/>
+    <rect x="244" y="160" width="26" height="130" rx="6" fill="#FF6A1A"/>
+    <rect x="288" y="245" width="26" height="45" rx="6" fill="#FF8D4D"/>
+    <rect x="332" y="195" width="26" height="95" rx="6" fill="#FF6A1A"/>
+  </g>
+  <line x1="106" y1="290" x2="364" y2="290" stroke="#28405A" stroke-width="1.5"/>
+  <g fill="#8CA0B3" font-size="12" text-anchor="middle">
+    <text x="125" y="308">J1</text>
+    <text x="169" y="308">J2</text>
+    <text x="213" y="308">J3</text>
+    <text x="257" y="308">J4</text>
+    <text x="301" y="308">J5</text>
+    <text x="345" y="308">J6</text>
+  </g>
+
+  <!-- Cycle time trend -->
+  <text x="112" y="338" fill="#8CA0B3" font-size="12" letter-spacing="0.5">CYCLE TIME</text>
+  <text x="112" y="366" fill="#FFFFFF" font-size="26" font-weight="700">38.2<tspan font-size="14" fill="#8CA0B3"> sec</tspan></text>
+  <polyline points="230,368 260,352 288,360 316,338 344,346 372,326 400,334 420,320"
+            fill="none" stroke="#FF6A1A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="420" cy="320" r="4.5" fill="#FFFFFF"/>
+
+  <!-- Connectivity icon, top-right of housing -->
+  <g transform="translate(486,100)" stroke="#8CA0B3" stroke-width="2.4" fill="none" stroke-linecap="round">
+    <path d="M0 14 C6 6, 18 6, 24 14"/>
+    <path d="M5 18 C9 13, 15 13, 19 18"/>
+    <circle cx="12" cy="22" r="2.2" fill="#8CA0B3" stroke="none"/>
+  </g>
+
+  <!-- Floating control pills bottom edge -->
+  <g transform="translate(280,392)">
+    <rect x="-96" y="-26" width="192" height="52" rx="26" fill="#FFFFFF" opacity="0.94"/>
+    <circle cx="-58" cy="0" r="16" fill="#F1F3F4"/>
+    <path d="M-63 -6 L-63 6 L-52 0 Z" fill="#0F1E2E"/>
+    <circle cx="0" cy="0" r="18" fill="#FF6A1A"/>
+    <path d="M-6 -8 L6 0 L-6 8 Z" fill="#FFFFFF"/>
+    <circle cx="58" cy="0" r="16" fill="#F1F3F4"/>
+    <rect x="52" y="-6" width="5" height="12" rx="2" fill="#0F1E2E"/>
+    <rect x="61" y="-6" width="5" height="12" rx="2" fill="#0F1E2E"/>
+  </g>
+
+  <!-- Decorative dots -->
+  <circle cx="580" cy="340" r="5" fill="#0F1E2E" opacity="0.15"/>
+  <circle cx="40" cy="120" r="6" fill="#FF6A1A" opacity="0.3"/>
+  <circle cx="30" cy="380" r="4" fill="#0F1E2E" opacity="0.15"/>
+</svg>
